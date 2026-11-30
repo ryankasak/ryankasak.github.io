@@ -25,7 +25,7 @@ I am the current editor of the <em>Proceedings of the Siouan and Caddoan Languag
 
 <div class="callout callout-success" markdown="0">
 <div class="callout-title">{% include icon.html name="calendar" class="callout-icon" %} Fall 2026 Semester</div>
-<p>I am on sabbatical for this semester and will return to campus for the Spring 2027 semester. Please feel free to reach out to me via email, through do note that I may take a while to respond, as I am not checking my OU email frequently.</p>
+<p>I am on sabbatical for this semester and will return to campus for the Spring 2027 semester. Please feel free to reach out to me via email, though do note that I may take a while to respond, as I am not checking my OU email frequently.</p>
 </div>
 
 <div class="banner-frame" markdown="0">
