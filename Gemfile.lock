@@ -111,6 +111,8 @@ GEM
       citeproc-ruby (>= 2.1.6)
       csl-styles (~> 2.0)
       jekyll (~> 4.0)
+    jekyll-seo-tag (2.9.1)
+      jekyll (>= 3.8, < 5.0)
     jekyll-sitemap (1.4.0)
       jekyll (>= 3.7, < 5.0)
     jekyll-watch (2.2.1)
@@ -218,6 +220,7 @@ DEPENDENCIES
   csv
   jekyll (~> 4.4)
   jekyll-scholar (~> 7.3)
+  jekyll-seo-tag (~> 2.8)
   jekyll-sitemap (~> 1.4)
   kramdown-parser-gfm
   observer

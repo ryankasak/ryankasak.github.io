@@ -3,6 +3,7 @@ source 'https://rubygems.org'
 gem "jekyll", "~> 4.4"
 gem "jekyll-scholar", "~> 7.3"
 gem "jekyll-sitemap", "~> 1.4"
+gem "jekyll-seo-tag", "~> 2.8"
 gem "kramdown-parser-gfm"
 gem "webrick", "~> 1.9"
 
